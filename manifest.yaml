@@ -1,0 +1,21 @@
+version: 1
+templates:
+  - source: templates/gitconfig.hbs
+    destination: .gitconfig
+    mode: 0o600
+  - source: templates/gitconfig-work.hbs
+    destination: .gitconfig-work
+    mode: 0o600
+  - source: templates/gitignore-global.hbs
+    destination: .gitignore_global
+    mode: 0o600
+  - source: templates/functions.hbs
+    destination: .functions
+  - source: templates/zshenv.hbs
+    destination: .zshenv
+  - source: templates/aliases.hbs
+    destination: .aliases
+  - source: templates/zshrc.hbs
+    destination: .zshrc
+  - source: templates/starship.hbs
+    destination: .config/starship.toml

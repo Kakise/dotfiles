@@ -1,0 +1,34 @@
+# Exports
+export LANG="fr_FR.UTF-8"
+export LC_ALL="fr_FR.UTF-8"
+export VISUAL="nvim"
+export EDITOR="$VISUAL"
+export GIT_EDITOR="nvim"
+
+# Docker
+export COLIMA_HOME=$HOME/.colima
+export DOCKER_HOST="unix://$HOME/.colima/default/docker.sock"
+export TESTCONTAINERS_DOCKER_SOCKET_OVERRIDE=/var/run/docker.sock
+
+# Load/install uv
+if [[ -f ~/.local/bin/uv ]]; then
+    . ~/.local/bin/env
+    export UV_PYTHON_PREFERENCE=only-managed
+fi
+
+# Load cargo environment
+if [[ -f ~/.cargo/env ]]; then
+    . ~/.cargo/env
+else
+    echo "Rust isn't installed"
+    echo "Installing it..."
+    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+    . ~/.cargo/env
+fi
+
+# Brew environment
+if [[ -f /opt/homebrew/bin/brew ]]; then
+    eval "$("/opt/homebrew/bin/brew" shellenv)"
+fi
+
+### SECRETS

@@ -1,0 +1,16 @@
+formulae:
+  - gh
+  - starship
+  - neovim
+  - node
+  - pre-commit
+  - pinentry-mac
+  - uv
+  - ruff
+  - fastfetch
+  - zsh-completions
+  - eza
+  - bat
+casks:
+  - codex
+  - font-jetbrains-mono-nerd-font

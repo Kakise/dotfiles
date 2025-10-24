@@ -1,0 +1,14 @@
+[user]
+    name = {{secrets.name}}
+    email = {{secrets.email}}
+[core]
+    editor = {{editor}}
+    excludesfile = ~/.gitignore_global
+    sshCommand = ssh -i ~/.ssh/id_perso
+[credential]
+    helper = osxkeychain
+
+[includeIf "gitdir:~/Clients"]
+    path = .gitconfig-work
+[includeIf "gitdir:~/Internal"]
+    path = .gitconfig-work
