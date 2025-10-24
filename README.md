@@ -1,4 +1,4 @@
-# dotstrap-config
+# dotfiles
 
 My personal macOS dotfiles and bootstrap configuration for [`dotstrap`](../dotstrap).
 `dotstrap` renders the templates in this repo, installs the listed Homebrew
